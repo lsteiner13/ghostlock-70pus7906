@@ -1,0 +1,29 @@
+# build outputs
+/build/
+/build_probe/
+*.o
+*.elf
+
+# large device dumps and images
+dump/
+dump2/
+*.img
+*.bin
+!reference/*.bin
+
+# run artifacts
+*.summary.txt
+*.run.log
+*.launch.out
+netlog*.txt
+*.results.txt
+probe*.summary.txt
+hot*.summary.txt
+hold*.summary.txt
+kmsg*.log
+ramwatch.log
+
+# scratch
+__pycache__/
+*.pyc
+.vs/

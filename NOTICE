@@ -1,0 +1,22 @@
+glv8 / GhostLock (CVE-2026-43499) - notice
+
+Purpose
+  Local privilege escalation on an owned
+  Philips 70PUS7906/12 (PH0M_EA_T32, kernel 4.19.195-ab200715), for security
+  research and device repair. Use only on hardware you own or are explicitly
+  authorized to test. See docs/ETHICS_AND_LEGAL.md.
+
+Third-party components
+  reference/futex_4.19.c, reference/rtmutex_4.19.c and the disassembly files
+  derived from the target kernel are Linux kernel material, GPL-2.0. They are
+  included for study only and are not linked into the exploit.
+
+  The exploitation concept and the vulnerability are attributed to the
+  GhostLock work / CVE-2026-43499. If `src/` contains portions derived from a
+  third-party proof of concept, that project's license applies to those
+  portions; the MIT grant in LICENSE covers the original additions
+  (device profile, allocator measurements, host root tooling, docs).
+
+No warranty
+  This software modifies kernel memory and SELinux state. It can reboot, brick,
+  or corrupt the device. Provided "as is", without warranty of any kind.
